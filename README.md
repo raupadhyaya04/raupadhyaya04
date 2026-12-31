@@ -11,7 +11,7 @@
 <br>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,haskell" /><br>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp" /><br>
   <img src="https://skillicons.dev/icons?i=react,ts" />
 </p>
 
